@@ -2307,7 +2307,6 @@ const swatchesData = [
     plant: "Madder",
     keywords: "Madder, Rubia tinctorum",
     carousel: [
-        {src:"swatches/bc_swa_0127/0001.webp",name: "",material: "linen"},
         {src:"swatches/bc_swa_0127/0002.webp",name: "",material: "cotton"},
         {src:"swatches/bc_swa_0127/0003.webp",name: "",material: "silk"},
         {src:"swatches/bc_swa_0127/0004.webp",name: "",material: "wool"},
