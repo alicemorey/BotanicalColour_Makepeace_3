@@ -99,59 +99,189 @@ body.guide-page {
 
 /* IMAGE FRAME AND IMAGE SIZING */
 
+
+/* =========================================
+   EDITORIAL IMAGE STYLING
+   REDPATH COLOUR
+========================================= */
+
+/* Base image container */
 .image-placeholder {
   position: relative;
+  width: 100%;
   overflow: hidden;
   box-sizing: border-box;
+  margin-bottom: 48px;
 }
 
-/* Images inside all image frames */
+/* Images retain their natural proportions */
 .image-placeholder img {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  max-width: 100%;
   object-fit: contain;
   object-position: center;
 }
 
-/* Opening illustration */
+/* =========================================
+   LARGE SECTION IMAGES
+========================================= */
+
+/* Opening image */
 .image-opening {
-  height: 300px;
+  width: 100%;
+  margin: 0 0 58px;
 }
 
-/* Wide image */
+/* Wide introductory images */
 .image-wide {
-  height: 260px;
+  width: 100%;
+  margin: 0 0 58px;
 }
 
-/* Equipment illustration */
+/* Equipment */
 .image-equipment {
-  height: 260px;
+  width: 100%;
+  margin: 0 0 48px;
 }
 
-/* Alum illustration */
+/* Alum */
 .image-alum {
-  height: 280px;
+  width: 100%;
+  margin: 0 0 58px;
 }
 
-/* Dyeing photograph */
+/* Dyeing */
 .image-dyeing {
-  height: 280px;
+  width: 100%;
+  margin: 0 0 58px;
 }
 
-/* Colour note illustration */
+/* Colour note */
 .image-colour-note {
-  height: 260px;
+  width: 100%;
+  margin: 0 0 58px;
 }
 
-/* Fibre illustrations */
+/* =========================================
+   SMALLER SUPPORTING IMAGES
+========================================= */
+
 .fibre-image {
-  height: 180px;
+  width: 100%;
+  margin-bottom: 28px;
 }
 
-/* Split feature photographs */
+.record-image {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+/* =========================================
+   SPLIT LAYOUT PHOTOGRAPHS
+========================================= */
+
 .split-photo {
-  height: 280px;
+  width: 100%;
+  margin: 0;
+  align-self: stretch;
+}
+
+.split-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =========================================
+   IMAGE AND HEADING SPACING
+========================================= */
+
+.image-placeholder + h2 {
+  margin-top: 0;
+  margin-bottom: 32px;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .image-placeholder {
+    margin-bottom: 36px;
+  }
+
+  .image-opening,
+  .image-wide,
+  .image-equipment,
+  .image-alum,
+  .image-dyeing,
+  .image-colour-note {
+    margin-bottom: 40px;
+  }
+
+  .split-photo {
+    margin: 12px 0 24px;
+  }
+
+  .image-placeholder + h2 {
+    margin-bottom: 24px;
+  }
+
+}
+
+/* =========================================
+   WIDER EDITORIAL IMAGES
+========================================= */
+
+.guide-sheet .image-opening,
+.guide-sheet .image-wide,
+.guide-sheet .image-equipment,
+.guide-sheet .image-alum,
+.guide-sheet .image-dyeing,
+.guide-sheet .image-colour-note {
+
+  width: calc(100% + 40px);
+  max-width: none;
+  margin-left: -20px;
+  margin-right: -20px;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+
+  .guide-sheet .image-opening,
+  .guide-sheet .image-wide,
+  .guide-sheet .image-equipment,
+  .guide-sheet .image-alum,
+  .guide-sheet .image-dyeing,
+  .guide-sheet .image-colour-note {
+
+    width: calc(100% + 46px);
+    margin-left: -23px;
+    margin-right: -23px;
+
+  }
+
+}
+
+@media (max-width: 430px) {
+
+  .guide-sheet .image-opening,
+  .guide-sheet .image-wide,
+  .guide-sheet .image-equipment,
+  .guide-sheet .image-alum,
+  .guide-sheet .image-dyeing,
+  .guide-sheet .image-colour-note {
+
+    width: calc(100% + 36px);
+    margin-left: -18px;
+    margin-right: -18px;
+
+  }
+
 }
 
 /* Record keeping illustration */
